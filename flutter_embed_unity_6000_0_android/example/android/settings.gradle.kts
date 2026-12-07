@@ -20,9 +20,9 @@ plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
     // This is the AGP (Android Gradle Plugin) version.
     // The version of Gradle is specified in gradle-wrapper.properties.
-    id("com.android.application") version "9.1.0" apply false
+    id("com.android.application") version "9.3.1" apply false
     // This is the Kotlin Gradle Plugin version
-    id("org.jetbrains.kotlin.android") version "2.4.0" apply false
+    id("org.jetbrains.kotlin.android") version "2.4.20" apply false
 }
 
 include(":app")
