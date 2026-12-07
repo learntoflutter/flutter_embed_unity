@@ -1,6 +1,6 @@
-## 2.1.0-dev.1
+## 2.1.0
 
-August 2026
+December 2026
 
 ### Gradle 9 compatibility
 
