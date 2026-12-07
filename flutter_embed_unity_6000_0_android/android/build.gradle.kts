@@ -22,22 +22,6 @@ plugins {
     id("com.android.library")
 }
 
-
-// ------------------------------------------------------------
-// TODO: When the min Flutter SDK for this plugin is bumped to
-// >= 3.44 this entire block can be removed
-//
-// Backwards compatibility for Flutter versions < 3.44 to 
-// support apps on AGP versions less than 9: only apply the 
-// Kotlin Gradle Plugin if Gradle is < 9
-val agpMajor = com.android.Version.ANDROID_GRADLE_PLUGIN_VERSION.substringBefore('.').toInt()
-
-if (agpMajor < 9) {
-    apply(plugin = "org.jetbrains.kotlin.android")
-}
-// ------------------------------------------------------------
-
-
 android {
     namespace = "com.learntoflutter.flutter_embed_unity_android"
     compileSdk = 35
@@ -83,27 +67,11 @@ android {
     }
 }
 
-
-
-// ------------------------------------------------------------
-// TODO: When the min Flutter SDK for this plugin is bumped to
-// >= 3.44 this block should be replaced with:
-//
-// kotlin {
-//     compilerOptions {
-//         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
-//     }
-// }
-//
-// Use explicit extension configuration for compatibility with Flutter < 3.44,
-// where the Kotlin Gradle plugin may be conditionally applied (e.g. with AGP 9).
-project.extensions.configure(org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension::class.java) {
+kotlin {
     compilerOptions {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
-// ------------------------------------------------------------
-
 
 dependencies {
     testImplementation("org.jetbrains.kotlin:kotlin-test")

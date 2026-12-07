@@ -70,26 +70,23 @@ packages:
   flutter_embed_unity:
     dependency: "direct main"
     description:
-      name: flutter_embed_unity
-      sha256: "25e061dcbf3573d27bd6ca57b8617653b5d6829ef64d16d93c58f486b81e9bf6"
-      url: "https://pub.dev"
-    source: hosted
+      path: "../../flutter_embed_unity"
+      relative: true
+    source: path
     version: "2.1.0"
   flutter_embed_unity_2022_3_ios:
     dependency: transitive
     description:
-      name: flutter_embed_unity_2022_3_ios
-      sha256: e1626561635b264ed849f0ea74f92d6d6e023a37c1620bb02be87745ba4c095f
-      url: "https://pub.dev"
-    source: hosted
+      path: "../../flutter_embed_unity_2022_3_ios"
+      relative: true
+    source: path
     version: "2.1.0"
   flutter_embed_unity_6000_0_android:
     dependency: "direct main"
     description:
-      name: flutter_embed_unity_6000_0_android
-      sha256: ae89064d3a6e40cd0107482eea90cf41881a2fbede5054261bfde7f1bff478e9
-      url: "https://pub.dev"
-    source: hosted
+      path: ".."
+      relative: true
+    source: path
     version: "2.1.0"
   flutter_embed_unity_platform_interface:
     dependency: transitive
@@ -321,4 +318,4 @@ packages:
     version: "3.2.0"
 sdks:
   dart: ">=3.13.0 <4.0.0"
-  flutter: ">=3.35.0"
+  flutter: ">=3.44.0"

@@ -1,3 +1,11 @@
+## 2.2.0
+
+December 2026
+
+* As part of Flutter's ecosystem-wide migration to AGP's built-in Kotlin support, the minimum supported Flutter version is now 3.44.0. Legacy Kotlin Gradle Plugin compatibility has been removed in accordance with [Flutter's latest guidance](https://flutter.dev/blog/whats-new-in-flutter-3-50).
+* Bumped Gradle, AGP and Kotlin to Flutter's suggested minimum versions for Flutter 3.50
+
+
 ## 2.1.0
 
 August 2026
