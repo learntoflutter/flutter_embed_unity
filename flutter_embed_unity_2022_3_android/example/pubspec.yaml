@@ -13,6 +13,7 @@ dependencies:
   flutter_embed_unity_2022_3_android: ^2.1.0
   flutter_embed_unity: ^2.1.0
   intl: any
+  material_ui: ^1.13.0
 
 
 dev_dependencies:

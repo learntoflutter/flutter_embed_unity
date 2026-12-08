@@ -32,7 +32,7 @@ For iOS only, you do not need to add any additional dependency - the default imp
 After setting up your Unity and Flutter project (see below), use the `EmbedUnity` widget to show your Unity game and listen to messages sent from your Unity scripts. Use the top level dart function `sendToUnity` to send messages from Flutter to any game object in Unity which has a `MonoBehaviour` script attached containing a public function accepting one `string` parameter.
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_embed_unity/flutter_embed_unity.dart';
 
 void main() {
@@ -594,7 +594,7 @@ You should now be able to use the plugin!
 - Simply drop the `EmbedUnity` widget where you want to render Unity. For example:
 
 ```dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_embed_unity/flutter_embed_unity.dart';
 
 class Example extends StatelessWidget {
