@@ -1,3 +1,10 @@
+## 2.1.1
+
+December 2026
+
+* Replaced usages of `package:flutter/material.dart` with the new standalone `package:material_ui/material_ui.dart` in example app
+
+
 ## 2.1.0
 
 August 2026
