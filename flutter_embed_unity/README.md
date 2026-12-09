@@ -130,19 +130,6 @@ It is important that you only use the Unity versions listed below. Failure to do
 </details>
 
 
-## Only supports Flutter 3.3.x, 3.7.x, 3.10.x, 3.13.x, 3.22.x or later
-
-Due to various issues in Flutter support for native platform views, only certain versions of Flutter are currently supported:
-
-* [Flutter #103630: Platform views are drawn at the wrong position and don't fill the parent](https://github.com/flutter/flutter/issues/103630) (affects Flutter 3.0.x)
-* [Flutter #141068: Flutter 3.16 regression - Virtual display platform view is invisible on Android < 10](https://github.com/flutter/flutter/issues/141068) (affects Flutter 3.16.x and 3.19.x)
-* [Flutter #142952: Virtual display - Buggy resize with Android 12+](https://github.com/flutter/flutter/issues/142952) (affects Flutter 3.19.x)
-
-This is being tracked in [#12](https://github.com/learntoflutter/flutter_embed_unity/issues/12) and [#14](https://github.com/learntoflutter/flutter_embed_unity/issues/14) (many thanks to [@timbotimbo](https://github.com/timbotimbo))
-
-Upcoming versions may only support Flutter 3.38 and newer due to [changes to iOS UIScene lifecycle requirements](https://docs.flutter.dev/release/breaking-changes/uiscenedelegate#migration-guide-for-flutter-plugins), this is being tracked in [#71](https://github.com/learntoflutter/flutter_embed_unity/issues/71)
-
-
 ## Known issues with AR when using Flutter 3.22 or later, and Android API 32 (version 12 / Snow Cone) or earlier
 
 Due to [Issue #21](https://github.com/learntoflutter/flutter_embed_unity/issues/21), AR may crash when using Flutter 3.22+ on Android API 32 or earlier. There is currently a workaround available, however this workaround may break in future versions of flutter. The workaround is documented in [Issue #21](https://github.com/learntoflutter/flutter_embed_unity/issues/21) (thanks [@timbotimbo](https://github.com/timbotimbo))
@@ -973,6 +960,21 @@ libdispatch.dylib`:
 This can be resolved by disabling 'Thread Performance Checker' in your Xcode scheme (see [#28](https://github.com/learntoflutter/flutter_embed_unity/issues/28) for more info):
 
 ![b7cc87349704f02ed91be4b0014a353a2e005d98_2_690x228](https://github.com/user-attachments/assets/88038f06-0343-4360-a1cf-ae1d72732fd2)
+
+
+## Issues with older versions of Flutter (no longer supported)
+
+There are various issues in native platform view rendering in legacy versions of Flutter - these are no longer supported:
+
+* [Flutter #103630: Platform views are drawn at the wrong position and don't fill the parent](https://github.com/flutter/flutter/issues/103630) (affects Flutter 3.0.x)
+* [Flutter #141068: Flutter 3.16 regression - Virtual display platform view is invisible on Android < 10](https://github.com/flutter/flutter/issues/141068) (affects Flutter 3.16.x and 3.19.x)
+* [Flutter #142952: Virtual display - Buggy resize with Android 12+](https://github.com/flutter/flutter/issues/142952) (affects Flutter 3.19.x)
+
+See also:
+
+* [#12](https://github.com/learntoflutter/flutter_embed_unity/issues/12)
+* [#14](https://github.com/learntoflutter/flutter_embed_unity/issues/14)
+* [#71](https://github.com/learntoflutter/flutter_embed_unity/issues/71)
 
 
 # Plugin developers / contributors
